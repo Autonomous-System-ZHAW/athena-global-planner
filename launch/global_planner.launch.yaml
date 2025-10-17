@@ -1,0 +1,6 @@
+launch:
+
+- node:
+    pkg: "global_planner"
+    exec: "global_planner"
+    name: "global_planner_controller"
